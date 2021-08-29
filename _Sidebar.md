@@ -1,6 +1,6 @@
 [[home]]
 - [[dependencies]]
 - [[security]]
--   [[token]]
+  - [[token]]
 - [[configuration]]
   - [[eslint-prettier]]
